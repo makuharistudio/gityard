@@ -1,0 +1,12 @@
+{
+  "reposPath": "~/gityard",
+  "outPath": "~/gityard/.assets",
+  "maxFileBytes": 262144,
+  "maxRawBytes": 8388608,
+  "maxReadmeBytes": 200000,
+  "maxCommits": 300,
+  "maxFileHistory": 24,
+  "maxContentVersions": 8,
+  "maxLog": 5000,
+  "maxEntries": 8000
+}

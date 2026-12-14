@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; media-src 'none'; object-src 'none'; frame-src 'none'; worker-src 'none'; manifest-src 'none'">
+  <title>GITYARD</title>
+  <link rel="stylesheet" href="style/app.css">
+  <!-- Same-origin file. Applies the saved theme and font size before first paint. No inline script. -->
+  <script src="js/boot.js"></script>
+</head>
+<body>
+  <a class="skip" href="#workspace">Skip to content</a>
+  <div id="app">
+    <header class="topbar" id="topbar"></header>
+    <main class="workspace" id="workspace"></main>
+    <footer class="statusbar" id="statusbar"></footer>
+  </div>
+  <div id="tooltip" class="comment-tip hidden" role="tooltip"></div>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
